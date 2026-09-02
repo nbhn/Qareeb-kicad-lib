@@ -30,9 +30,9 @@
           "status": "stable",
           "kicad_version": ">=10.0",
           "download_url": "https://github.com/nbhn/Qareeb-kicad-lib/releases/download/v1.0.0/Qareeb-kicad-lib-1.0.0.zip",
-          "download_size": 245760,
+          "download_size": 72839,
           "install_size": 512000,
-          "download_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "download_sha256": "e3a61957bd9790dc7f8e1cc098db7a39c744b1bebf315e245bdb3eeb2ed17d90"
         }
       ]
     }
