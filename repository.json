@@ -1,9 +1,15 @@
 {
-  "repositories": [
-    {
-      "name": "Qareeb Component Library",
-      "description": "Professional KiCad symbols, footprints, and 3D models for ESP modules, LoRa boards, and custom components",
-      "url": "https://raw.githubusercontent.com/nbhn/Qareeb-kicad-lib/main/packages.json"
+  "$schema": "https://gitlab.com/kicad/code/kicad/-/raw/master/kicad/pcm/schemas/pcm.v1.schema.json#/definitions/Repository",
+  "maintainer": {
+    "name": "Qareeb Team",
+    "contact": {
+      "github": "nbhn"
     }
-  ]
+  },
+  "name": "Qareeb Component Library",
+  "description": "Professional KiCad symbols, footprints, and 3D models for ESP modules, LoRa boards, and custom components",
+  "packages": {
+    "url": "https://raw.githubusercontent.com/nbhn/Qareeb-kicad-lib/main/packages.json",
+    "sha256": "596ba7ce11f915f52efae33314e213a48e03b512ce7e332925ff6264105e25af"
+  }
 }
