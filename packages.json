@@ -1,5 +1,4 @@
 {
-  "$schema": "https://raw.githubusercontent.com/KiCad/kicad-pcm/main/schema/v1/packages.json",
   "packages": [
     {
       "name": "Qareeb Component Library",
