@@ -1,0 +1,42 @@
+# KiCad backups and auto-saves
+*~
+*.bak
+*-bak
+*.swp
+*.swo
+*-cache
+.DS_Store
+Thumbs.db
+
+# KiCad cache files
+fp-info-cache
+sym-lib-cache
+__pycache__/
+
+# PCM temporary files
+*.zip
+
+# Test files (don't commit test schematics/PCBs)
+test_*.kicad_sch
+test_*.kicad_pcb
+test_*.sch
+test_*.pcb
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+$RECYCLE.BIN/
+ehthumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build output
+build/
+dist/

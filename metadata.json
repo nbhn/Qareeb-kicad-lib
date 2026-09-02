@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/KiCad/kicad-pcm/main/schema/v1/metadata.json",
+  "name": "Qareeb Component Library",
+  "description": "Professional KiCad symbols, footprints, and 3D models for ESP modules, LoRa boards, and custom components",
+  "identifier": "com.qareeb.kicad-lib",
+  "type": "library",
+  "author": {
+    "name": "Qareeb Team",
+    "contact": {
+      "web": "https://github.com/nbhn"
+    }
+  },
+  "maintainer": {
+    "name": "Qareeb Team",
+    "contact": {
+      "web": "https://github.com/nbhn"
+    }
+  },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://github.com/nbhn/Qareeb-kicad-lib",
+    "documentation": "https://github.com/nbhn/Qareeb-kicad-lib/blob/main/README.md",
+    "repository": "https://github.com/nbhn/Qareeb-kicad-lib"
+  },
+  "tags": [
+    "ESP32",
+    "ESP8266",
+    "LoRa",
+    "SX1278",
+    "wireless",
+    "microcontroller"
+  ]
+}
