@@ -1,38 +1,37 @@
 {
-  "version": 1,
   "packages": [
     {
+      "$schema": "https://go.kicad.org/pcm/schemas/v1",
       "name": "Qareeb Component Library",
-      "description": "Professional KiCad symbols, footprints, and 3D models for ESP modules, LoRa boards, and custom components",
-      "identifier": "com.qareeb.kicad-lib",
+      "description": "Symbols, footprints and 3D models for ESP modules, LoRa boards and custom components",
+      "description_full": "Professional KiCad library maintained by the Qareeb team. Includes symbols, footprints and 3D models for ESP32, ESP8266, LoRa modules and custom boards.",
+      "identifier": "com.github.nbhn.qareeb-kicad-lib",
       "type": "library",
       "author": {
         "name": "Qareeb Team",
         "contact": {
-          "web": "https://github.com/nbhn"
+          "github": "nbhn"
         }
       },
       "maintainer": {
         "name": "Qareeb Team",
         "contact": {
-          "web": "https://github.com/nbhn"
+          "github": "nbhn"
         }
       },
       "license": "MIT",
       "resources": {
-        "homepage": "https://github.com/nbhn/Qareeb-kicad-lib",
-        "documentation": "https://github.com/nbhn/Qareeb-kicad-lib/blob/main/README.md",
-        "repository": "https://github.com/nbhn/Qareeb-kicad-lib"
+        "homepage": "https://github.com/nbhn/Qareeb-kicad-lib"
       },
       "versions": [
         {
           "version": "1.0.0",
           "status": "stable",
-          "kicad_version": ">=10.0",
-          "download_url": "https://github.com/nbhn/Qareeb-kicad-lib/releases/download/v1.0.0/Qareeb-kicad-lib-1.0.0.zip",
+          "kicad_version": "10.0",
+          "download_sha256": "e3a61957bd9790dc7f8e1cc098db7a39c744b1bebf315e245bdb3eeb2ed17d90",
           "download_size": 72839,
-          "install_size": 512000,
-          "download_sha256": "e3a61957bd9790dc7f8e1cc098db7a39c744b1bebf315e245bdb3eeb2ed17d90"
+          "download_url": "https://github.com/nbhn/Qareeb-kicad-lib/releases/download/v1.0.0/Qareeb-kicad-lib-1.0.0.zip",
+          "install_size": 512000
         }
       ]
     }

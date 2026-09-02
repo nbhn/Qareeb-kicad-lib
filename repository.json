@@ -1,14 +1,16 @@
 {
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "Qareeb Component Library",
   "maintainer": {
     "name": "Qareeb Team",
     "contact": {
       "github": "nbhn"
     }
   },
-  "name": "Qareeb Component Library",
-  "description": "Professional KiCad symbols, footprints, and 3D models for ESP modules, LoRa boards, and custom components",
   "packages": {
     "url": "https://raw.githubusercontent.com/nbhn/Qareeb-kicad-lib/main/packages.json",
-    "sha256": "596ba7ce11f915f52efae33314e213a48e03b512ce7e332925ff6264105e25af"
+    "sha256": "0679b8099d8787b502fdb446abf90781e9abf53867f1b29989ec9d08323ef389",
+    "update_time_utc": "2026-09-02 12:31:09",
+    "update_timestamp": 1788352269
   }
 }
